@@ -24,7 +24,7 @@ Passionate about building modern web applications, exploring Artificial Intellig
 ## 🌐 Connect with Me
 
 <p align="left">
-<a href="https://linkedin.com/in/sidratul-muntaha" target="_blank">
+<a href="https://www.linkedin.com/in/sidra-tul-muntaha-50b27b323?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40"/>
 </a>
 
