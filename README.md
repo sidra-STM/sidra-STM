@@ -1,67 +1,99 @@
-# <div align="center">Hi 👋, I'm Sidratul Muntaha</div>
+<h1 align="center">Hi 👋, I'm Sidratul Muntaha</h1>
 
-<div align="center">
+<h3 align="center">
+💻 Computer Science Student | 🌐 Aspiring Full-Stack Web Developer | 🤖 AI Enthusiast
+</h3>
 
-### 💻 Computer Science Student | 🌐 Full-Stack Web Developer | 🤖 AI Enthusiast
-
-*"Building meaningful software, one project at a time."*
-
-</div>
+<p align="center">
+Passionate about building modern web applications, exploring Artificial Intelligence, and continuously learning new technologies.
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a passionate **Computer Science student** from **Pakistan 🇵🇰** with a strong interest in **Full-Stack Web Development**, **Artificial Intelligence**, and **Software Engineering**.
-
-I enjoy turning ideas into real-world applications and continuously improving my skills by building practical projects. My GitHub serves as a portfolio of my learning journey, where I document projects, experiment with new technologies, and challenge myself to grow as a developer every day.
-
----
-
-## 🚀 What I'm Currently Working On
-
-* 🌐 Building Full-Stack Web Applications
-* 💡 Strengthening my JavaScript and React skills
-* 🤖 Exploring Artificial Intelligence and Machine Learning
-* 📚 Learning modern Software Engineering practices
-* 🛠 Creating projects that solve real-world problems
+* 🎓 Computer Science Student from Pakistan 🇵🇰
+* 🌱 Currently learning **Full-Stack Web Development and Artificial Intelligence**
+* 🚀 Building real-world projects to strengthen my development skills
+* 💡 Interested in Web Development, AI, and Problem Solving
+* 🎯 Goal: Build innovative software that creates a positive impact
+* 📫 Reach me at: **[sidrayasir575@gmail.com](mailto:sidrayasir575@gmail.com)**
 
 ---
 
-## 🛠 Tech Stack
+## 🌐 Connect with Me
 
-### Languages
+<p align="left">
+<a href="https://linkedin.com/in/sidratul-muntaha" target="_blank">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40"/>
+</a>
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp" />
-</p>
-
-### Frameworks & Libraries
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,bootstrap" />
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</p>
-
-### Currently Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb" />
+<a href="https://instagram.com/sidra.stm" target="_blank">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40" height="40"/>
+</a>
 </p>
 
 ---
 
-## 🎯 My Goals
+## 🛠 Languages & Tools
 
-* 🌟 Become a skilled Full-Stack Developer
-* 🤖 Specialize in Artificial Intelligence
-* 🚀 Build software that creates real-world impact
-* 📖 Never stop learning and improving
+<p align="left">
+
+<a href="https://www.w3.org/html/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://www.w3.org/Style/CSS/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://react.dev/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://nodejs.org">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://www.python.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://isocpp.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://git-scm.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://github.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://code.visualstudio.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="40" height="40"/>
+</a>
+
+<a href="https://www.postman.com/">
+<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40"/>
+</a>
+
+</p>
+
+---
+
+## 🚀 Current Focus
+
+* 🌐 Full-Stack Web Development
+* ⚛️ React & Node.js
+* 🤖 Artificial Intelligence
+* 📚 Software Engineering
+* 💻 Building practical, real-world projects
 
 ---
 
@@ -69,37 +101,35 @@ I enjoy turning ideas into real-world applications and continuously improving my
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=sidra-STM&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidra-STM&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=sidra-STM&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 🌱 Philosophy
+## 🌟 My Goals
 
-> *"Great software isn't built overnight—it's built through consistency, curiosity, and continuous learning."*
-
----
-
-## 📫 Connect with Me
-
-* 💼 LinkedIn: https://linkedin.com/in/YOUR-LINKEDIN
-* 📧 Email: [YOUR_EMAIL@gmail.com](mailto:YOUR_EMAIL@gmail.com)
+* 🚀 Become a skilled Full-Stack Software Engineer
+* 🤖 Specialize in Artificial Intelligence
+* 🌍 Build technology that solves real-world problems
+* 📖 Continue learning and growing every day
 
 ---
 
-<div align="center">
+## 💭 Favorite Quote
 
-### ⭐ Thanks for visiting my profile!
+> *"Success isn't built in a day—it's built through consistency, curiosity, and continuous learning."*
 
-*"Code. Learn. Build. Repeat."* 🚀
+---
 
-</div>
+<p align="center">
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
