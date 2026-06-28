@@ -1,13 +1,105 @@
-<h1 align="center">Hi 👋, I'm Sidratul Muntaha</h1>
-<h3 align="center">A passionate full stack developer from Pakistan</h3>
+# <div align="center">Hi 👋, I'm Sidratul Muntaha</div>
 
-- 📫 How to reach me **sidrayasir575@gmail.com**
+<div align="center">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sidratul muntaha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sidratul muntaha" height="30" width="40" /></a>
-<a href="https://instagram.com/sidra.stm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sidra.stm" height="30" width="40" /></a>
+### 💻 Computer Science Student | 🌐 Full-Stack Web Developer | 🤖 AI Enthusiast
+
+*"Building meaningful software, one project at a time."*
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I'm a passionate **Computer Science student** from **Pakistan 🇵🇰** with a strong interest in **Full-Stack Web Development**, **Artificial Intelligence**, and **Software Engineering**.
+
+I enjoy turning ideas into real-world applications and continuously improving my skills by building practical projects. My GitHub serves as a portfolio of my learning journey, where I document projects, experiment with new technologies, and challenge myself to grow as a developer every day.
+
+---
+
+## 🚀 What I'm Currently Working On
+
+* 🌐 Building Full-Stack Web Applications
+* 💡 Strengthening my JavaScript and React skills
+* 🤖 Exploring Artificial Intelligence and Machine Learning
+* 📚 Learning modern Software Engineering practices
+* 🛠 Creating projects that solve real-world problems
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,bootstrap" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+</p>
+
+### Currently Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb" />
+</p>
+
+---
+
+## 🎯 My Goals
+
+* 🌟 Become a skilled Full-Stack Developer
+* 🤖 Specialize in Artificial Intelligence
+* 🚀 Build software that creates real-world impact
+* 📖 Never stop learning and improving
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 🌱 Philosophy
+
+> *"Great software isn't built overnight—it's built through consistency, curiosity, and continuous learning."*
+
+---
+
+## 📫 Connect with Me
+
+* 💼 LinkedIn: https://linkedin.com/in/YOUR-LINKEDIN
+* 📧 Email: [YOUR_EMAIL@gmail.com](mailto:YOUR_EMAIL@gmail.com)
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+*"Code. Learn. Build. Repeat."* 🚀
+
+</div>
